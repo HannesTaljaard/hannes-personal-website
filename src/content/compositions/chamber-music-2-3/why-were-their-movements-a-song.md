@@ -23,7 +23,7 @@ Total duration c. 18’45”
 #### Lullaby
 
 
-#### I have been thnking
+#### I have been thinking
 
 
 #### A story about regrets
