@@ -16,3 +16,18 @@ At the centre of my inspiration for these simple pieces lie convictions and a qu
 5. Walking song – dabbing and flicking (c. 3’05”)
 
 Total duration c. 18’45”
+
+#### A simple song
+
+
+#### Lullaby
+
+
+#### I have been thnking
+
+
+#### A story about regrets
+
+
+#### Walking song
+
