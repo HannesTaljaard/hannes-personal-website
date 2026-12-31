@@ -3,7 +3,7 @@ title: 'Let the Games begin! The Opening Act'
 subtitle: 'Two vibraphones and two marimbas'
 year: 2014
 category: 'chamber-music-4'
--scoreURL: '/scores/Let_the_Games_begin_Taljaard.pdf'
+scoreURL: '/scores/Let_the_Games_begin_Taljaard.pdf'
 ---
 
 This composition can be played on one vibraphone and one marimba (by four musicians).
