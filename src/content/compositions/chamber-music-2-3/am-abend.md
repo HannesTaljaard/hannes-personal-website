@@ -24,9 +24,14 @@ Quickly now, then we´ll sleep soon.
 You are mine, a magic being.
 You are my darling child,
 the most beautiful being.
-
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Kinderszenen_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Liedchen
 When the evening wind bothers you,
 and the moon brings tears to your eyes:
 Sing with me!
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Liedchen_Taljaard.pdf" download>Download Score</a>
+</div>
