@@ -25,9 +25,7 @@ Actually, the simple song is not heard. I imagine that this composition draws us
 
 #### Lullaby
 An incantation is formed by the gently rocking alternation of long beats and short beats, as well as the melody that subtly transforms by shifting its position in the scale. This incantation is a desperate ritual for bringing back that which has been lost.
-<div class="not-prose mt-4 mb-8">
-  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Lullab_Damdi_Taljaard.pdf" download>Download Score</a>
-</div>
+
 
 #### I have been thinking
 Thoughts, memories, observations, reflections: the shapes that sunlight makes on the ground when filtered through leaves. In some inner worlds, similar patterns are created when ‘drawing towards’ and ‘closing away’ are present at the same time.
