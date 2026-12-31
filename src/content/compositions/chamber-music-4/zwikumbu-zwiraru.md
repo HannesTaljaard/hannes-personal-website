@@ -43,6 +43,9 @@ With how many calabashes?
 With three.  
 Why does the baby cry?  
 She cries because she is hungry.</i>
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/IhiZZ_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Siembamba
 his lullaby is very well-known among Afrikaans-speaking South Africans. It is thought that the text might refer to events during the Anglo-Boer War, but there are also other ideas on what the text could mean. I have known this song ever since I can remember. It is one of the lullabies that my mother sang to us.
@@ -56,6 +59,9 @@ Trap op sy kop, dan is hy dood!
 Siembamba, mommy’s little Darling.  
 Break his neck, throw him in the ditch.  
 Step on his head and he’ll be dead!</i>
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/SiembambaZZ_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Thula Thu'
 This well-known lullaby is often sung in South Africa and has a rich history. I know it from hearing and I often used it when teaching. I also arranged it for choir, and it was the inspiration for another choir composition of mine.
@@ -73,4 +79,6 @@ in the morning.
 
 There is a light drawing you,  
 Showing you the way home.</i>
-
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/ThulaThuZZ_Taljaard.pdf" download>Download Score</a>
+</div>
