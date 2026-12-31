@@ -13,3 +13,20 @@ The two songs in this collection can be performed separately. If they are perfor
 
 
 Total duration c. 8’20”
+
+#### Kinderszenen
+Put away all your toys and all your thingamajigs!
+A bunny, a bear, an elephant,
+an ape, a horse, a coelacanth:
+all together...
+Quickly now, then we´ll sleep soon.
+= = =
+You are mine, a magic being.
+You are my darling child,
+the most beautiful being.
+
+
+#### Liedchen
+When the evening wind bothers you,
+and the moon brings tears to your eyes:
+Sing with me!
