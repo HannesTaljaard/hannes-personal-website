@@ -16,3 +16,18 @@ The current version is a reworking of an earlier composition with the same title
 4. Epilogue: Sarabande 4 (c. 1’00”)
 
 Total duration: 12 minutes
+
+#### Sarabande 1 & Double
+
+
+#### Sarabande 2 & Double
+
+
+#### Chorale
+
+
+#### Cadenza & Sarabande 3
+
+
+#### Epilogue: Sarabande 4
+

@@ -16,3 +16,18 @@ In the title, the word ‘they’ refers to me and two of my brothers, and the r
 5. while drifting with the sun (c. 4’00”)
 
 Total duration: c. 15’30” or 17’30” depending on which version of the fourth movement is performed
+
+#### while swinging from branches
+
+
+#### while walking on wobbly stones
+
+
+#### while swimming
+
+
+#### when diving into the water
+
+
+#### while drifting with the sun
+

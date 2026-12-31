@@ -18,3 +18,23 @@ The title refers to the ritornelli of, for example, the Concerti Grossi. I do no
 7. Danza Lenta (c. 1’40”)
 
 Total duration c. 23 minutes
+
+#### Recitativo 1
+
+
+#### Danza Piccola
+
+
+#### Aria 1
+
+
+#### Danza Svelta
+
+
+#### Recitativo 2
+
+
+#### Aria 2
+
+
+#### Danza Lenta
