@@ -48,7 +48,7 @@ With three.
 Why does the baby cry?  
 She cries because she is hungry.</i>
 <div class="not-prose mt-4 mb-8">
-  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Piani_Ihi_Taljaard.pdf" download>Download Score</a>
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Piano_Ihi_Taljaard.pdf" download>Download Score</a>
 </div>
 
 #### Siembamba
