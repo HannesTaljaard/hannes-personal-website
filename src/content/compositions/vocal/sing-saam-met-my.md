@@ -19,18 +19,18 @@ This composition is a collection, and the five works can be performed in any com
 Total duration c. 6 minutes
 A document with more information about this composition can be downloaded here.
 
-Speelgoedliedjie
+#### Speelgoedliedjie
 
 
-Aandgebedjie
+#### Aandgebedjie
 
 
-‘n Lawwe Telrympie
+#### ‘n Lawwe Telrympie
 
 
-Wiegeliedjie
+#### Wiegeliedjie
 
 
-Liedjie-vir-as-Baba-nie-kan-slaap-nie
+#### Liedjie-vir-as-Baba-nie-kan-slaap-nie
 
 
