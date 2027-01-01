@@ -26,6 +26,9 @@ Mgenhliziyo yami
 Hush, my beloved sweetheart!  
 Death, you are a thief for stealing  
 the one I love with all my heart!
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Thula_Piano_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Spi, mladenets
 While travelling through Circassia (home of the Don Cossacks) in 1840 the Russian poet Mikhail Lermontov heard a mother singing to her fatherless baby. The poet remembered the melody, rewrote the text, and thus a popular lullaby originated. In the six stanzas of the song the mother sings about war, the death of the father, and the Cossack’s code of honour and revenge. But from the fourth stanza the look turns inward, and we get a hint of the true pathos behind something as deceptively straightforward and simple as a lullaby:
@@ -39,4 +42,7 @@ Bayushki Bayou...
 
 Sleep young one, my beautiful one.  
 Loo lah...
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Spi_Piano_Taljaard.pdf" download>Download Score</a>
+</div>
 
