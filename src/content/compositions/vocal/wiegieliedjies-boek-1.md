@@ -28,7 +28,9 @@ Sleep, little one!
 Daddy’s going to the Cape /to buy some cakes.
 Tomorrow you will open your eyes.
 You’ll sit in the corner eating a small, sweet biscuit, taking it with your little hand, and biting it with your little teeth
-
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/W2_Slaapdeuntjie_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Slaapkous
 Slaapkop, doedeldop
@@ -41,7 +43,9 @@ Sleepy one, big puppet yawning;
 Doesn’t get up before nine o’clock.
 You, who sleep long, and yawn while in bed
 A big puppet who does not rise before nine o’clock
-
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/W2_Slaapkous_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Trippe, Trappe Trone
 Trippe, trappe, trone
@@ -55,6 +59,9 @@ Om al die diertjies op te pas!
 
 The pigs are in the beans, the cows are in the meadow… Horses, ducks, geese…
 I wish the little one were older and able to tend the animals!
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/W2_Trippe_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### My Engeltjies
 Saans, as ek bed toe gaan.
@@ -71,6 +78,9 @@ En twee wat my wys
 Na die Hemelse Paradys!
 
 When I go to bed at night, sixteen little angels keep watch over me: two at my head, two at my feet, two on my right, two on my left; two covering me, two waking me; and two to teach me the Lord’s way… And two showing me to Heavenly Paradise.
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/W2_My_Engeltjies_Taljaard.pdf" download>Download Score</a>
+</div>
 
 #### Doe-doe
 Doedoe my seuntjie,
@@ -90,3 +100,6 @@ Sleep, my child
 Hush, my little lad and listen to the wind
 It’s cold and wet outside…
 My precious one!
+<div class="not-prose mt-4 mb-8">
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/W2_Doedoe_Taljaard.pdf" download>Download Score</a>
+</div>
