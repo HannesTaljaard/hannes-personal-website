@@ -152,10 +152,12 @@ const description = "Compositions" // TODO
         <div class="flex flex-col space-y-4 mb-16">
             {vocalCompositions.map(composition => (
                 <div class="font-serif">
-                    <div class="group text-xl font-semibold flex items-center w-fit space-x-2">
-                        <span>{composition.data.title} ({composition.data.year})</span>
-                        {/* <Icon class="group-hover:translate-x-1 transition duration-300 ease-in-out min-w-5 min-h-5" name="prime--arrow-right" /> */}
-                    </div>
+                    <a href={'/compositions/' + composition.id} class="group text-xl font-semibold mb-2 flex items-center w-fit space-x-2 hover:underline underline-offset-8">
+                        <div class="group text-xl font-semibold flex items-center w-fit space-x-2">
+                            <span>{composition.data.title} ({composition.data.year})</span>
+                            <Icon class="group-hover:translate-x-1 transition duration-300 ease-in-out min-w-5 min-h-5" name="prime--arrow-right" />
+                        </div>
+                    </a>
                     <span class="italic text-lg">{composition.data.subtitle}</span>
                 </div>
             ))}

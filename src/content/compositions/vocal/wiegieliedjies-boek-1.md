@@ -3,7 +3,6 @@ title: 'Wiegieliedjies, Boek 1'
 subtitle: 'soprano, clarinet, bassoon, and piano'
 year: 1999
 category: 'vocal'
-scoreURL: '/public/scores/XXX.pdf'
 ---
 This is the first piece that I composed specifically for the soprano Erica Eloff. The inspiration for the songs were my own childhood, and the rich possibilities of timbre and expression inherent in the ensemble.
 
