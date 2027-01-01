@@ -3,7 +3,6 @@ title: 'Sing saam met My!'
 subtitle: 'soprano, violin, cello, and piano; an alternative version exists for soprano and piano; also for other voice types (transposed)'
 year: 2014
 category: 'vocal'
-scoreURL: '/public/scores/XXX.pdf'
 ---
 soprano, violin, cello, and piano; alternative versions exist for soprano and piano; and for baritone and piano; there is also a version for baritone, piano, cello and harp. Transposed versions for other voice types can be requested. 
 The composition works well in dramatised versions, such as the one that I performed with friends in Vienna in November 2024. (Documented on the allerdings page on my website, and listed on the performance page.)

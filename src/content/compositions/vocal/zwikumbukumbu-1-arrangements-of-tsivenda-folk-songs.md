@@ -3,7 +3,6 @@ title: 'Zwikumbukumbu 1: Arrangements of Tsivenda Folk Songs'
 subtitle: 'voice and piano'
 year: 2003
 category: 'vocal'
-scoreURL: '/public/scores/XXX.pdf'
 ---
 These four songs are taken from a collection of songs and stories published in Venda Lashu (edited by Jaco Kruger). I wrote piano accompaniments for several of the songs in Venda Lashu. The songs and stories were collected in the part of South Africa where I was born, and working one the accompaniments many years later felt like a visited to that beautiful part of the world. 
 
