@@ -16,3 +16,31 @@ When one reflects on complex relationships (experienced or observed), one realis
 7. Abwesenheit (c. 1’25”) – *Absence*
 
 Total duration c. 10’30”
+
+
+#### Zurückhaltend / Cautious
+The music floats in E Major / G sharp Minor, and the harmonic process will be clear when the decrescendos are exquisitely shaped.
+
+
+#### Dankbarkeit / Gratitude
+When we analyse the chords, the progressions are very conventional. When pedal indications and dynamics are strictly observed, the dissonances and ambiguity of the chords will be supported. This is, in fact the ‘real’ harmonic phenomena.
+
+
+#### Abfindend / Resigned
+The generative principle of the harmonic process is the conflict between lines and chords. This is most clearly heard when one compares the first two measures with measure 10. The pianist should not be scares of playing loud, and to give weight to the accompanying lines – the newness of the piece is to be found there.
+
+
+#### Leichtigkeit / Lightness
+This piece sounds very simple. However, the harmonic structure is not conventional. This piece is offered as a repose, even a resolution to the emotional dissonances of the preceding and subsequent pieces.
+
+
+#### Zögernd / Hesitant
+The first idea (based upon prolongations of rich chords) is offered three times, and the contrasting ideas is offered twice: first as a single melodic line, and then as a variation on that line, with a second line added.
+
+
+#### Beteuerung / Declaration
+The generative principle of the harmonic process is related to that heard of the second piece. The second part of this piece provides a soothing contrast in the form of a single, rich sonority that is prolonged.
+
+
+#### Abwesenheit / Absence
+The piece, like the second piece, works with conventional chord progressions. Those listening carefully to the chords that accompany the repeat of the melody, will hear new ideas embedded in what has gone before. The rich texture of the lower layer, is offered as an extensive support of the emotionality of the melody. It is almost a piece in itself.

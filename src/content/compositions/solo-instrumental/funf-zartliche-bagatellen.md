@@ -13,3 +13,22 @@ I wrote many piano compositions as I grew up; some were notated, and then were l
 - 5 (c. 4’00”)
 
 Total duration c. 7 minutes
+
+#### The first bagatelle
+The statement of a simple, flowing melody is preceded by a peaceful introduction based on the first phrase of the melody. Chords are spread around, and a simple bassline supports, and provides a ‘counter-expression’.
+
+
+#### The second bagatelle
+More than twenty years after I composed by second piano etude, I realised the resemblance between the opening measures of Setude 2 and of Bagatelle 2: jumpy rhythms, contrasted with accented beats.
+
+
+#### The third bagatelle
+The tonality in this one is clearer and simpler than in the others. In the left hand, a broken E flat minor chord supports two consecutive melodies that ‘flicker’ in the same way: some groups of tones clashing with the chord, and some groups merging.
+
+
+#### The fourth bagatelle
+This is one of the earliest compositions that arose as an experiment with meters with unequal beat, and the metric processes that are made possible by these meters. The three-beat cycles are arranged in short-short-long (3+3+4). The melody in the right hand plays sometimes with and sometimes against the meter, and in the middle section one hears proper metric dissonance when the two layers are in clear conflict.
+
+
+#### The fifth bagatelle
+Although the last piece sounds quite different from the others, it has relationships with the preceding three bagatelles. It might be easiest to hear the relationships between this bagatelle and the third Bagatelle.
