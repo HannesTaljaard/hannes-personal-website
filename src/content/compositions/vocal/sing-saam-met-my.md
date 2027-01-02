@@ -31,7 +31,7 @@ Quickly now, then we´ll sleep very soon.
 #### Aandgebedjie
 This games involves shapes, sizes, textures, colours and sounds. The parent and the child pretends to pray for protection against nocturnal creatures, but these creatures do not have names. And so, their characteristics take the place of names.
 <div class="not-prose mt-4 mb-8">
-  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Sing_AangebedjieC_Trio_Taljaard.pdf" download>Download Score</a>
+  <a class="inline-flex w-fit items-center rounded-md bg-blue-800 px-5 py-2.5 font-sans text-base font-medium text-white no-underline hover:bg-blue-950 focus:outline-none focus:ring-4 focus:ring-blue-400" href="/scores/Sing_AandgebedjieC_Trio_Taljaard.pdf" download>Download Score</a>
 </div>
 
 #### ‘n Lawwe Telrympie
